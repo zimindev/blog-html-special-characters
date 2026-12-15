@@ -1,0 +1,4 @@
+.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;padding:0;list-style:none;text-align:center;font-size:1.6rem}
+.codes li{padding:14px;background:#161b22;border-radius:12px}
+.codes code{display:block;font-size:.9rem}
+.narrow{width:150px;padding:10px;border:1px dashed #ffa657}
